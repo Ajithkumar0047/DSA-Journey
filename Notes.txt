@@ -1,0 +1,24 @@
+Arrays:
+	- **Jagged Array:** Rows have different lengths; `arr[i].length`.
+	- **Matrix Reversal:** Swap `mat[i][j]` ↔ `mat[i][n-1-j]`; Time `O(n²)`, Space `O(1)`.
+	- **ArrayList:** Dynamic, resizable array; `size` ≠ `capacity`.
+	- **Resizing:** Larger array + element copying.
+	- **Complexity:** `get/set` — `O(1)`; append — amortized `O(1)`; indexed insert/remove — `O(n)`.
+	- **`int`:** Primitive; cannot be `null`.
+	- **`Integer`:** Wrapper class; can be `null`.
+	- **Generics:** `ArrayList<Integer>` ✓; `ArrayList<int>` ✗.
+	- **Autoboxing:** `int` → `Integer`.
+	- **Unboxing:** `Integer` → `int`; `null` causes `NullPointerException`.
+	- **Wrapping purpose:** Collections, `null` support, utility methods.
+	- **Removal:** `remove(1)` → index; `remove(Integer.valueOf(1))` → value.
+
+
+Doubts came :
+	What is a jagged array? A 2D array whose rows can have different lengths.
+	Why use arr[i].length? Each row may have a different number of elements.
+	What happens when an ArrayList becomes full? It creates a larger internal array and copies the existing elements.
+	What is the difference between size and capacity? Size is the number of stored elements; capacity is the internal array's available space.
+	Why use Integer instead of int in ArrayList? Collections require reference types, so Integer is used.
+	What is autoboxing? Automatic conversion from a primitive to its wrapper class.	
+	What is unboxing? Automatic conversion from a wrapper object to its primitive.
+	Why are wrapper classes needed? They let primitive values work with collections and provide object-related features.
