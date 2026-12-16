@@ -5,7 +5,7 @@ class Solution {
             int d=n%10;
             sum+=d*d;
             n/=10;
-        }
+        } 
         return sum;
     }
     public boolean isHappy(int n) {
